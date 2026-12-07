@@ -1,0 +1,25 @@
+#phJasminActivityOptions
+@me I'd better call Jasmin. !show(phJasmin),to(phJasmin,y=0,t=500)
+@me . . . !sfx(phonetap.ogg),delay(500),sfx(phonedial.ogg)delay(1000)
+@phJasmin Hello? !addVar(callJasmin,1)
+@Charley Hi, Jasmin?
+@phJasmin Hello?
+@Charley H-
+@phJasmin Sorry, I can barely hear you!
+@Charley HELLO JASMIN!
+@phJasmin Is this Charley?
+@Charley YES. Hi.
+@phJasmin Sorry, I'm at the club. Is something wrong?
+@Charley No. No!
+@Charley Everything is fine.
+@phJasmin Well, what's up?
+@Charley Err, Kraken...
+@phJasmin What about Kraken?
+@Charley What am I doing with him?
+@phJasmin What?
+@Charley I mean, what does he like to do?
+@Charley He looks a little annoyed at me.
+@phJasmin Oh. Oh, don't worry about that.
+@phJasmin He just hasn't gotten to know you yet.<br>He's' not a monster.
+@Charley A monster?
+!goto(backstoryKrakenCharms1)

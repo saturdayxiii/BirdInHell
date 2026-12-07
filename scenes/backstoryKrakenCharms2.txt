@@ -1,0 +1,6 @@
+#backstoryKrakenCharms2
+@phJasmin "I leave the TV on for him during the day, but he knows I'm supposed to be home at night."
+@phJasmin "He might need cuddles.<br>If that doesn't make your bird too jealous."
+@me
+*My bird? -> backstoryWrenBird
+*It's not a problem. -> takeKraken

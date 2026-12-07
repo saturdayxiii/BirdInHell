@@ -1,0 +1,16 @@
+#takeKraken
+@Charley "Of course I'll look after Kraken for the evening.
+ !to(phJasmin,y=200,t=500),delay(500),hide(phJasmin)
+@me That's how I got a bird in my apartment. 
+@Kraken reeaa....
+@me He seemed very warey of me. 
+@me I suppose bird-sitting was just as surprising as being asked out to dance.
+@Charley "Well, Wren, Jasmin thinks you're a bird."
+@Charley "I hope you two will be friends like she wants."
+@Wren BLUB
+@Kraken reeaa....
+@Charley "We'll do our best."
+@Charley "We'll have to show her that fish can be just as impressive.<br>Right, Wren?"
+@Wren BLUB
+@Charley Right...
+!if(KrakenActivities>0 & readPamphlet>0 -> activityLoopAll | if(KrakenActivities>0 -> activityLoopKraken |if(readPamphlet>0 -> activityLoopWren | noActivity)))

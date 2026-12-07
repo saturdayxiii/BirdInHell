@@ -1,0 +1,17 @@
+#storyStart
+@phJasmin "Hey can I ask a big, big favor?" !bg(bgRoom.webp),show(Charley),show(phJasmin),fadein,say(storyStartphJasmin01a.aac)
+@me Jasmin had asked over the phone.<br>I would have said yes to anything. !say(storyStartme01.aac)
+@me People don't typically talk to me, let alone call. !say(storyStartme02.aac)
+@me What could she have needed? !say(storyStartme03.aac)
+@phJasmin "I know it's short notice but I was hoping to go dancing with friends tonight-" !say(storyStartphJasmin02.aac)
+@Charley "Like a party?" !say(storyStartCharley01.aac)
+@me My mind wandered.  !say(storyStartme04.aac)
+@Charley "I don't really dance, but I suppose it'd be a nice change to go out." !say(storyStartCharley02.aac)
+@me I'd never danced before, but that wasn't the time to worry about it.<br>I was sure I could look up one or two moves that might impress her. !say(storyStartme05.aac)
+@me Heck, maybe I could of impressed everyone. A couple kicks and a twirl.<br>It might get everyone clapping and circling. Then I could really bust loose. !say(storyStartme06.aac)
+@phJasmin "Oh! Well... it's not my party to invite people to. I was hoping you could watch Kraken. !say(storyStartphJasmin03.aac)
+@Charley "Of course! I'd do anything!" !say(storyStartCharley03.aac)
+@Charley "..."
+@Charley "Kraken?" !say(storyStartCharley04.aac)
+@phJasmin "Remember my cockatoo? He doesn't like being alone. And I'd prefer another bird owner to look after him." !say(storyStartphJasmin04.aac)
+*Oh -> backstoryLoop

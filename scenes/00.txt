@@ -1,0 +1,10 @@
+#00
+!bg(bgHouse.webp),bgm(bgm01.ogg),next,fadein
+@me The fire was bad. !say(00me01.aac),fx(police)
+@me The smoke was suffocating. !say(00me02.aac),sfx(siren.wav,,0.05),delay(3356),sfx(siren.wav,,0.05)
+@me Everyone outside the blazing house were choking as the awful stench scratched the breath from our throats.  !say(00me03.aac)
+@me My life was certainly worse off, but the real sting, !say(00me04.aac),sfx(siren.wav,,0.05),delay(3356),sfx(siren.wav,,0.05)
+@me that I knew I could never undo, !say(00me05.aac)
+@me was the way she was looking at me. !say(00me06.aac),sfx(siren.wav,,0.2)
+!sfx(siren.wav,,0.4),to(background,br=6,t=50,w),fx(policeOff),background(KrakenCloseUp.webp),to(background,reset=filter,t=300,w),delay(400),fadeOut(1500)
+!goto(storyStart)

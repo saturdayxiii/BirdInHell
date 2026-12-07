@@ -1,0 +1,11 @@
+#backstoryKrakenCharms1
+@phJasmin "Yea! Kraken the monster cockatoo, loll!" !setVar(KrakenActivities,1)
+@phJasmin "For real though he's a big sweetie. I can't remember the last time he even squawked."
+@Charley "So he's pretty chill?"
+@phJasmin "Usually. He likes to play though. He keeps my friends entertained when they come over."
+@me Friends? If I take care of the bird maybe I could come visit.
+@Charley "How often do your friends come over?"
+@phJasmin "Not too often. Every once in a while.<br>I think they come over just to see Kraken."
+@Charley "People can come over just to see the bird?"
+@phJasmin "He's a real mog maxer! He'll call me Pretty, and he likes to dance, sing, and do tricks for people."
+!goto(KrakenCharmsChoice)

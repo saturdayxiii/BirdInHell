@@ -1,0 +1,13 @@
+#noActivity
+@Charley Hi, Kraken.
+@Kraken . . .
+@Charley . . .
+@Charley Right.
+@Charley So what are we going to do?
+@Kraken .
+@Kraken . .
+@Kraken . . .
+@Charley Right.
+@me Maybe I should call Jasmin?
+*Figure something else out -> noActivity 
+*Call Jasmin -> phJasminActivityOptions

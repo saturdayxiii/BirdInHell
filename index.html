@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bird In Hell</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<audio id="backgroundAudio" loop></audio>
+<div id="background"></div>
+
+<div id="titleScreen">
+    <h1 id="titleHeading"></h1>
+    <div class="titleButtons">
+        <button type="button" onclick="titleStart()">Start</button>
+        <button type="button" onclick="titleOptions()">Options</button>
+    </div>
+</div>
+
+<div id="story-container">
+    <div id="speaker"></div>
+    <div id="story">Loading...</div>
+    <div id="choices"></div>
+	<button type="button" id="autoButton" onclick="toggleAuto(event)">AUTO</button>
+</div>
+<div id="Charley" class="base">
+	<div id="adiaHairBack" class="base"></div>
+	<div id="adiaBottom" class="base"></div>
+	<div id="adiaTop" class="base"></div>
+	<div id="adiaHair" class="base"></div>
+	<div id="adiaAccessory" class="base"></div>
+	<div id="adiaFace" class="base"></div>
+</div>
+<div id="Wren" class="base">
+	<div id="rossiFace" class="base"></div>
+</div>
+<div id="phJasmin" class="base">
+	<div id="grisBottom" class="base"></div>
+	<div id="grisTop" class="base"></div>
+	<div id="grisFace" class="base"></div>
+</div>
+<div id="colorFade"></div>
+<div id="optionsButton" class="optionsButton">
+  <button type="button" onclick="openModal()">⚙</button>
+</div>
+
+<!-- Modal box for volume controls -->
+<div id="optionsModal" class="options" onclick="event.stopPropagation()">
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <!-- Pane 1: volume + menu buttons -->
+    <div id="optionsMain">
+        <label for="bgmVolume">Music:</label>
+        <input type="range" id="bgmVolume" min="0" max="1" step="0.05" oninput="setVolume('bgm', this.value)">
+        <p></p>
+        <label for="sfxVolume">Sound Effects:</label>
+        <input type="range" id="sfxVolume" min="0" max="1" step="0.05" oninput="setVolume('sfx', this.value)">
+        <p></p>
+        <label for="voiceVolume">Voices:</label>
+        <input type="range" id="voiceVolume" min="0" max="1" step="0.05" oninput="setVolume('voice', this.value)">
+        <p></p>
+        <button type="button" onclick="showPane('saves')">Save / Load</button>
+    </div>
+
+    <!-- Pane 2: save menu -->
+    <div id="savePane" style="display:none">
+        <button type="button" onclick="showPane('main')">&larr; Back</button>
+        <div class="saveRow">
+            <input type="text" id="saveTitle" maxlength="40"
+                   onkeydown="if (event.key === 'Enter') doSave()">
+            <button type="button" onclick="doSave()">Save</button>
+        </div>
+        <div id="saveMessage"></div>
+        <div id="saveList"></div>
+        <div class="saveActions">
+            <button type="button" id="loadBtn" onclick="doLoad()">Load</button>
+            <button type="button" id="deleteBtn" onclick="doDelete()">Delete</button>
+        </div>
+    </div>
+</div>
+<script src="functions.js"></script>
+</body>
+</html>

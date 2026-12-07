@@ -1,0 +1,32 @@
+#danceKraken
+So If I could get the parrot to bust a move with me, then maybe I'd be able to go dancing with Jasmin and her friends?
+"How about it?"
+I extended a hand to the bird as if it would take it. Then I pulled back at my elbow and dipped my shoulders to make a wave across my body.
+"Oomph oomph oomph"
+I mouthed a bassline and Kraken bobbed his head up and down, staring at me intently. He knew what was up.
+I swayed back and forth and with a spin I waltzed my way up to the bird. I then kneeled down and put my hand on the floor, palm up, so Kraken could actually climb on.
+He kept bobbing his head but opened his wings and gave a little hop towards me.
+
+"Krreeaaaarcch!"
+
+Kraken screeched and pounced onto my forearm with a tight pinch.
+
+"OW! Your claws!"
+I jumped back and Kraken fluttered backwards on top of his cage. He looked back over his wing and glared at me as I stumbled back and rubbed my soar arm.
+It was wet with some faint streaks of blood.
+"You need your nails cut!"
+Kraken hopped off the travel cage and waddled confidently to my desk. He peered back at me from beneath its cover.
+
+!if(KrakenVocab>?)
+"Viscious attack."
+
+"What?!"
+Did he do that on purpose? Or wasn't that something Jasmin taught him?
+
+@none
+Hmmmmm...
+The scratches on my arm really itched.
+Kraken just sat in the shadow and traced circles in the air with his head.
+
+*Give Kraken a treat -> giveTreat
+*Do something else -> !if(readPamplet>0 -> ActivityLoopWren | ActivityLoop)

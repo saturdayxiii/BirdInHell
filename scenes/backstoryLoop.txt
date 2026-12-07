@@ -1,0 +1,5 @@
+#backstoryLoop
+@me 
+*Bird owner? -> backstoryWrenBird
+*Kraken the Cockatoo? -> backstoryKrakenCharms1
+*Of course -> takeKraken
